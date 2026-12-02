@@ -24,7 +24,7 @@
 
 - 🤖 [Bölüm #01: Claude Code & Agent Güçlendiriciler](#bolum-01)
 - 🎨 [Bölüm #02: Tasarımcı Gibi Kodla (UI & Web Araçları)](#bolum-02)
-- ✍️ [Bölüm #03: AI Metin İyileştirme & Token Tasarrufu](#bolum-03) *(Yakında)*
+- ✍️ [Bölüm #03: AI Metin İyileştirme & Token Tasarrufu](#bolum-03)
 - 🛡️ [Bölüm #04: AI Güvenlik & Kod Denetimi](#bolum-04) *(Yakında)*
 - ✨ [Bölüm #05: 3D, Video Kurgu & Görsel Efektler](#bolum-05) *(Yakında)*
 - ⚙️ [Bölüm #06: Agent Komutları, MCP & Otomasyon](#bolum-06) *(Yakında)*
@@ -82,10 +82,33 @@
 ---
 
 <a id="bolum-03"></a>
-
 ## ✍️ Bölüm #03: AI Metin İyileştirme & Token Tasarrufu
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[blader/humanizer](https://github.com/blader/humanizer)** | 🟢 | Yazıdaki 26 AI kalıbını buluyor ve anlamı değiştirmeden metni daha doğal hale getiriyor. |
+| **[JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)** | 🟢 | Ajanın gereksiz uzun konuşmasını kesiyor; repodaki örnekte aynı çözüm 63 yerine 20 token. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop)** | 🟢 | Yazıdaki 20+ AI kalıbını temizliyor, kişisel üslubunu koruyor. |
+
+**⚡ Kurulum**
+
+```
+# humanizer (Claude Code içinde)
+/plugin marketplace add blader/humanizer
+/plugin install humanizer@humanizer
+
+# caveman (Node.js 22.13+)
+npx @caveman-ai/cli@latest
+```
+
+> 💡 humanizer'ın amacı AI dedektörlerini atlatmak değil, okunabilirlik. Kalıplar İngilizce metin üzerine kurulu.
+
+---
 
 <a id="bolum-04"></a>
 
