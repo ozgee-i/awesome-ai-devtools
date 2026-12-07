@@ -25,7 +25,7 @@
 - 🤖 [Bölüm #01: Claude Code & Agent Güçlendiriciler](#bolum-01)
 - 🎨 [Bölüm #02: Tasarımcı Gibi Kodla (UI & Web Araçları)](#bolum-02)
 - ✍️ [Bölüm #03: AI Metin İyileştirme & Token Tasarrufu](#bolum-03)
-- 🛡️ [Bölüm #04: AI Güvenlik & Kod Denetimi](#bolum-04) *(Yakında)*
+- 🛡️ [Bölüm #04: AI Güvenlik & Kod Denetimi](#bolum-04)
 - ✨ [Bölüm #05: 3D, Video Kurgu & Görsel Efektler](#bolum-05) *(Yakında)*
 - ⚙️ [Bölüm #06: Agent Komutları, MCP & Otomasyon](#bolum-06) *(Yakında)*
 - 🎭 [Bölüm #07: Açık Kaynak AI Video & Dudak Senkronizasyonu](#bolum-07) *(Yakında)*
@@ -111,10 +111,33 @@ npx @caveman-ai/cli@latest
 ---
 
 <a id="bolum-04"></a>
-
 ## 🛡️ Bölüm #04: AI Güvenlik & Kod Denetimi
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector)** | 🟢 | Bir skill'i ya da MCP sunucusunu kurmadan önce tarıyor; gizli talimatları, ortam değişkeni toplamayı ve veri sızdırmayı yakalayıp 0–100 arası risk skoru veriyor. |
+| **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | 🟢 | Kodlama ajanını 6 aşamalı bir güvenlik denetçisine dönüştürüyor; bulguyu, onu çürütmeye çalışan ikinci bir ajan doğruluyor. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[usestrix/strix](https://github.com/usestrix/strix)** | 🟢 | Açık kaynak, yapay zekâ destekli sızma testi aracı. |
+
+**⚡ Kurulum**
+
+```
+# SkillSpector
+uv tool install git+https://github.com/NVIDIA/skillspector.git
+skillspector scan <skill klasörü veya repo linki>
+
+# security-audit-skill (ardından ajana: "security audit this codebase")
+npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit
+```
+
+> 💡 Güvenlik denetimini mümkünse izole (sandbox) bir ortamda çalıştır.
+
+---
 
 <a id="bolum-05"></a>
 
