@@ -26,7 +26,7 @@
 - 🎨 [Bölüm #02: Tasarımcı Gibi Kodla (UI & Web Araçları)](#bolum-02)
 - ✍️ [Bölüm #03: AI Metin İyileştirme & Token Tasarrufu](#bolum-03)
 - 🛡️ [Bölüm #04: AI Güvenlik & Kod Denetimi](#bolum-04)
-- ✨ [Bölüm #05: 3D, Video Kurgu & Görsel Efektler](#bolum-05) *(Yakında)*
+- ✨ [Bölüm #05: 3D, Video Kurgu & Görsel Efektler](#bolum-05)
 - ⚙️ [Bölüm #06: Agent Komutları, MCP & Otomasyon](#bolum-06) *(Yakında)*
 - 🎭 [Bölüm #07: Açık Kaynak AI Video & Dudak Senkronizasyonu](#bolum-07) *(Yakında)*
 - 🚀 [Bölüm #08: Test, CRM & Girişimci (SaaS) Kitleri](#bolum-08) *(Yakında)*
@@ -143,7 +143,30 @@ npx skills add https://github.com/cloudflare/security-audit-skill --skill securi
 
 ## ✨ Bölüm #05: 3D, Video Kurgu & Görsel Efektler
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[img2threejs/img2threejs](https://github.com/img2threejs/img2threejs)** | 🟢 | Tek bir görselden nesneyi yalnızca kodla, Three.js modeli olarak yeniden kuruyor. Demo galerisi: [img2threejs.io](https://img2threejs.io) |
+| **[nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft)** | 🟢 | Kaydırmayla canlanan siteler tasarlıyor; mobili ayrı düşünüyor ve bitmiş sayfayı tarayıcıda kendisi kontrol ediyor. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[textbehindimage.com](https://textbehindimage.com)** | 🟢 | Fotoğraftaki yazıyı nesnenin arkasına yerleştiriyor; kayıt istemiyor. |
+
+**⚡ Kurulum**
+
+```
+# img2threejs (Node.js 18+, Python 3.10+, Git)
+npx --yes img2threejs@latest install
+npx --yes img2threejs@latest doctor
+
+# scroll-craft (Claude Code içinde)
+/plugin marketplace add nateherkai/scroll-craft
+/plugin install nateherk-design
+```
+
+---
 
 <a id="bolum-06"></a>
 
