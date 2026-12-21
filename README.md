@@ -27,13 +27,13 @@
 - ✍️ [Bölüm #03: AI Metin İyileştirme & Token Tasarrufu](#bolum-03)
 - 🛡️ [Bölüm #04: AI Güvenlik & Kod Denetimi](#bolum-04)
 - ✨ [Bölüm #05: 3D, Video Kurgu & Görsel Efektler](#bolum-05)
-- ⚙️ [Bölüm #06: Agent Komutları, MCP & Otomasyon](#bolum-06) *(Yakında)*
-- 🎭 [Bölüm #07: Açık Kaynak AI Video & Dudak Senkronizasyonu](#bolum-07) *(Yakında)*
-- 🚀 [Bölüm #08: Test, CRM & Girişimci (SaaS) Kitleri](#bolum-08) *(Yakında)*
-- 💻 [Bölüm #09: Lokal AI (Offline)](#bolum-09) *(Yakında)*
-- 🕸️ [Bölüm #10: Web Kazıma & AI Veri Besleme](#bolum-10) *(Yakında)*
-- ⌨️ [Bölüm #11: Terminal Hızlandırıcılar](#bolum-11) *(Yakında)*
-- 🏗️ [Bölüm #12: SaaS Referans Projeleri](#bolum-12) *(Yakında)*
+- ⚙️ [Bölüm #06: Agent Komutları, MCP & Otomasyon](#bolum-06)
+- 🎭 [Bölüm #07: Açık Kaynak AI Video & Dudak Senkronizasyonu](#bolum-07)
+- 🚀 [Bölüm #08: Test, CRM & Girişimci (SaaS) Kitleri](#bolum-08)
+- 💻 [Bölüm #09: Lokal AI (Offline)](#bolum-09)
+- 🕸️ [Bölüm #10: Web Kazıma & AI Veri Besleme](#bolum-10)
+- ⌨️ [Bölüm #11: Terminal Hızlandırıcılar](#bolum-11)
+- 🏗️ [Bölüm #12: SaaS Referans Projeleri](#bolum-12)
 - 📚 [Hafta Sonu Öğrenme Rotası & Resmi Kaynaklar](#ogrenme-rotasi) *(Yakında)*
 
 ---
@@ -172,43 +172,136 @@ npx --yes img2threejs@latest doctor
 
 ## ⚙️ Bölüm #06: Agent Komutları, MCP & Otomasyon
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[addyosmani/agent-skills](https://github.com/addyosmani/agent-skills)** | 🟢 | Addy Osmani'nin derlediği 30+ Claude Code skill'i; proje başlatma, test, refactoring ve daha fazlası. |
+| **[apify/apify-mcp-server](https://github.com/apify/apify-mcp-server)** | 🟡 | Claude'a web kazıma ve otomasyon yetenekleri kazandıran MCP sunucusu. Ücretsiz plan aylık $5 kredi. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[qdhenry/Claude-Command-Suite](https://github.com/qdhenry/Claude-Command-Suite)** | 🟢 | Hızlı komut koleksiyonu; kod inceleme, belgeleme ve daha fazlası. |
+
+---
 
 <a id="bolum-07"></a>
 
 ## 🎭 Bölüm #07: Açık Kaynak AI Video & Dudak Senkronizasyonu
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[TMElyralab/MuseTalk](https://github.com/TMElyralab/MuseTalk)** | 🟢 | Ses dosyasından dudak hareketli video üretir; hızlı ve hafif. MIT lisansı. |
+| **[bytedance/LatentSync](https://github.com/bytedance/LatentSync)** | 🟢 | ByteDance'ın dudak senkronizasyon modeli; daha yüksek kalite ama daha yavaş. Apache-2.0 lisansı. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[KlingAIResearch/LivePortrait](https://github.com/KlingAIResearch/LivePortrait)** | 🟢 | Tek fotoğraftan canlı portre animasyonu; baş hareketleri ve mimikler. |
+
+> ⚠️ Bu araçları yalnızca kendi görüntünle veya izin aldığın kişilerin görüntüleriyle kullan.
+
+---
 
 <a id="bolum-08"></a>
 
 ## 🚀 Bölüm #08: Test, CRM & Girişimci (SaaS) Kitleri
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[TestSprite/testsprite-cli](https://github.com/TestSprite/testsprite-cli)** | 🟡 | AI destekli otomatik test yazıcı; mevcut kodunu analiz edip test senaryoları üretir. Ücretsiz plan ayda 150 kredi. |
+| **[Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill)** | 🟢 | Girişimciler için Claude Code skill'i; MVP planlama, fiyatlandırma ve lansman stratejisi. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[trycompai/crm](https://github.com/trycompai/crm)** | 🟢 | Açık kaynak CRM; kendi sunucuna kurulum gerekir. MIT lisansı. |
+
+---
 
 <a id="bolum-09"></a>
 
 ## 💻 Bölüm #09: Lokal AI (Offline)
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[ollama/ollama](https://github.com/ollama/ollama)** | 🟢 | Yerel bilgisayarında büyük dil modellerini çalıştır; Llama, Mistral, Gemma ve daha fazlası. İndirdikten sonra internetsiz çalışır. |
+| **[open-webui/open-webui](https://github.com/open-webui/open-webui)** | 🟢 | Ollama için ChatGPT benzeri arayüz; tarayıcıdan kullan, sohbet geçmişi tut. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** | 🟢 | C/C++ ile yazılmış, hızlı ve hafif LLM çalıştırıcı; Ollama'nın da temelinde bu var. |
+
+> 💡 İlk model indirmesi büyük olabilir (7B modeller ~4 GB). İndirdikten sonra internet gerekmez.
+
+---
 
 <a id="bolum-10"></a>
 
 ## 🕸️ Bölüm #10: Web Kazıma & AI Veri Besleme
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[mendableai/firecrawl](https://github.com/mendableai/firecrawl)** | 🟡 | Web sitelerini LLM'ler için yapılandırılmış veriye dönüştürür. Ücretsiz plan ayda 1.000 kredi; kendin barındırabilirsin. AGPL-3.0 lisansı. |
+| **[unclecode/crawl4ai](https://github.com/unclecode/crawl4ai)** | 🟢 | Hızlı ve ücretsiz web kazıyıcı; Markdown çıktısı, LLM'lerle uyumlu. Lokal kullanım tamamen ücretsiz. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[jina-ai/reader](https://github.com/jina-ai/reader)** | 🟢 | URL'yi `r.jina.ai/` ile başlat, sayfayı Markdown olarak al. API anahtarı gerektirmez. |
+
+---
 
 <a id="bolum-11"></a>
 
 ## ⌨️ Bölüm #11: Terminal Hızlandırıcılar
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[charmbracelet/glow](https://github.com/charmbracelet/glow)** | 🟢 | Terminalde Markdown dosyalarını güzel görüntüle; README'leri terminalde oku. |
+| **[ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide)** | 🟢 | Akıllı `cd` komutu; en sık gittiğin klasörleri öğrenir, `z proje` yazınca oraya gider. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[jesseduffield/lazygit](https://github.com/jesseduffield/lazygit)** | 🟢 | Terminal için görsel Git arayüzü; commit, branch ve merge işlemlerini klavyeyle hızlıca yap. |
+
+**⚡ Kurulum**
+
+```bash
+# macOS
+brew install glow zoxide lazygit
+
+# zoxide'ı aktifleştir (~/.zshrc veya ~/.bashrc'ye ekle)
+eval "$(zoxide init zsh)"
+```
+
+---
 
 <a id="bolum-12"></a>
 
 ## 🏗️ Bölüm #12: SaaS Referans Projeleri
 
-*Yakında eklenecek.*
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[dubinc/dub](https://github.com/dubinc/dub)** | 🟢 | Açık kaynak link kısaltma ve analiz platformu; Bitly alternatifi. AGPL-3.0 lisansı. |
+| **[calcom/cal.diy](https://github.com/calcom/cal.diy)** | 🟢 | Cal.com'un %100 MIT topluluk sürümü; Calendly alternatifi, yalnızca self-host. |
+
+**➕ Bonus**
+
+| Araç | Ücret | Ne işe yarar? |
+|---|---|---|
+| **[supabase/supabase](https://github.com/supabase/supabase)** | 🟢 | Açık kaynak Firebase alternatifi; veritabanı, kimlik doğrulama ve depolama. |
+
+> 💡 Bu projeler gerçek ürünlerin kaynak kodları; nasıl yapıldığını öğrenmek için incele, kendi projen için ilham al.
+
+---
 
 <a id="ogrenme-rotasi"></a>
 
